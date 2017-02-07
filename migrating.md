@@ -69,4 +69,27 @@
 
 | rgdal command    |  sf command |
 |------------------|-------------|
-| `readOGR(dsn, layer)` | `st_read(dsn, layer)` |
+| `checkCRSArgs` | `st_crs` | 
+| `CRSargs` | `st_crs` | 
+| `get_OVERRIDE_PROJ_DATUM_WITH_TOWGS84` |  |
+| `getPROJ4libPath` |  | 
+| `getPROJ4VersionInfo` |  | 
+| `llgridlines` | `st_graticule` | 
+| `make_EPSG` |  |   
+| `ogrDrivers` | `st_drivers` |            
+| `ogrFIDs` |  |                           
+| `ogrInfo` | `print` |                    
+| `ogrListLayers` | `st_layers` |
+| `OGRSpatialRef` | `st_crs` |
+| `project` | `st_transform` |
+| `projInfo` |  |
+| `projNAD` |  |     
+| `rawTransform` |  |   
+| `readOGR` | `st_read` |
+| `RGB2PCT` |  | 
+| `setCPLConfigOption` | see argument `options` of `st_read` |
+| `set_OVERRIDE_PROJ_DATUM_WITH_TOWGS84` |  |
+| `showEPSG` |  | 
+| `showP4` |  |    
+| `showWKT` | `st_as_text(crs)` |
+| `writeOGR` | `st_write` |
