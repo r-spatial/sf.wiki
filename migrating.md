@@ -4,4 +4,5 @@
 | `plot(x)`        | `plot(st_geometry(x))` |
 | `coordinates(x)=~x+y` | `st_as_sf(x, coords = c("x","y"))` |
 | `over(x,y,returnList=TRUE)` | `st_intersects(x,y)` |
-| `over(x,y)` | `sapply(st_intersects(x,y), function(z) if (length(z)==0) NA_integer_ else z[1])`
+| `over(x,y)` | `sapply(st_intersects(x,y), function(z) if (length(z)==0) NA_integer_ else z[1])` |
+| `spDists(x,y)` | `st_distance(x,y)` |
