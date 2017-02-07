@@ -17,6 +17,8 @@
 
 ## Full list of commands, exported by `sp`:
 
+| sp command       |  sf command |
+|------------------|-------------|
 | `addAttrToGeom` | `st_sf` |
 | `areaSpatialGrid` |  * |
 | `as.character.DMS` |   |
