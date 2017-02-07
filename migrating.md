@@ -17,7 +17,55 @@
 
 | rgeos command    |  sf command |
 |------------------|-------------|
-| `gLength(x, byid = TRUE)` | `st_length(x)` |
+| `append.poly` | |
+| `area.poly` | |
+| `gArea` | |
+| `gBinarySTRtreeQuery` | |
+| `gBoundary` | `st_boundary` |
+| `gBuffer` | `st_buffer` |
+| `gCentroid` | `st_centroid` |
+| `gContains` | `st_contains` |
+| `gContainsProperly` | `st_contains_properly` |
+| `gConvexHull` | `st_convex_hull` |
+| `gCoveredBy` | `st_covered_by` |
+| `gCovers` | `st_covers` |
+| `gCrosses` | `st_crosses` |
+| `gDelaunayTriangulation` | `st_triangulate` |
+| `gDifference` | `st_difference` |
+| `gDisjoint` | `st_disjoint` |
+| `gDistance` | `st_distance` |
+| `gEnvelope` | |
+| `gEquals` | `st_equals` |
+| `gEqualsExact` | `st_equals_exact` |
+| `getScale` | |
+| `gInterpolate` | |
+| `gIntersection` | `st_intersection` |
+| `gIntersects` | `st_intersects` |
+| `gIsEmpty` | |
+| `gIsRing` | |
+| `gIsSimple` | `st_is_simple` |
+| `gIsValid` | `st_is_valid` |
+| `gLength` | `st_length` |
+| `gLineMerge` | `st_linemerge` |
+| `gNearestPoints` | |
+| `gNode` | |
+| `gOverlaps` | `st_overlaps` |
+| `gPointOnSurface` | |
+| `gPolygonize` | `st_polygonize` |
+| `gProject` | |
+| `gRelate` | `st_relate` |
+| `gSimplify` | `st_simplify` |
+| `gSymdifference` | `st_sym_difference` |
+| `gTouches` | `st_touches` |
+| `gUnarySTRtreeQuery` | |
+| `gUnaryUnion` | `st_union` |
+| `gUnion` | `st_union` |
+| `gWithin` | `st_within` |
+| `gWithinDistance` | `st_within` |
+| `readWKT` | `st_as_sf` |
+| `version_GEOS` | `sf::sf_extSoftVersion()["GEOS"]` |
+| `version_GEOS0` | |
+| `writeWKT` | `st_as_text` |
 
 
 | rgdal command    |  sf command |
