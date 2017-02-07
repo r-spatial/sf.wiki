@@ -11,6 +11,5 @@
 | `merge(x,y)` | `merge(x,y)` |
 | `CRS(projargs)` | `st_crs(x)` |
 | `spTransform(x, CRSobj)` | `st_transform(x, crs)` |
-| `as(x, "Spatial")` | `st_as_sf(x)` |
 | `bbox(x)` | `st_bbox(x)` |
 | `rgeos::gLength(x, byid = TRUE)` | `st_length(x)` |
