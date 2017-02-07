@@ -35,7 +35,7 @@
 | `gEnvelope` | |
 | `gEquals` | `st_equals` |
 | `gEqualsExact` | `st_equals_exact` |
-| `getScale` | |
+| `getScale` | `st_precision`, `st_set_precision |
 | `gInterpolate` | |
 | `gIntersection` | `st_intersection` |
 | `gIntersects` | `st_intersects` |
@@ -61,6 +61,7 @@
 | `gWithin` | `st_within` |
 | `gWithinDistance` | `st_within` |
 | `readWKT` | `st_as_sf` |
+| `setScale` | `st_precision`, `st_set_precision` |
 | `version_GEOS` | `sf::sf_extSoftVersion()["GEOS"]` |
 | `version_GEOS0` | |
 | `writeWKT` | `st_as_text` |
