@@ -15,6 +15,167 @@
 | `spTransform(x, CRSobj)` | `st_transform(x, crs)` |
 | `bbox(x)` | `st_bbox(x)` or `matrix(st_bbox(x), 2)` to get the same output as `bbox`|
 
+## Full list of commands, exported by `sp`:
+
+| `addAttrToGeom` | `st_sf` |
+| `areaSpatialGrid` |  * |
+| `as.character.DMS` |   |
+| `as.double.DMS` |   |
+| `as.image.SpatialGridDataFrame` | *  |
+| `as.numeric.DMS` |   |
+| `as.SpatialLines.SLDF` | `st_geometry`  |
+| `as.SpatialPolygons.GridTopology` | see `st_makegrid`  |
+| `as.SpatialPolygons.PolygonsList` |  - |
+| `bbexpand` |   |
+| `bbox` | `st_bbox`  |
+| `bpy.colors` | `sf.colors`  |
+| `bubble` | see `plot`, use pararameter `cex`  |
+| `cbind.Spatial` | `cbind`  |
+| `char2dms` |   |
+| `compassRose` |   |
+| `coordinates` |   |
+| `coordinates<-` |   |
+| `coordinatevalues` |   |
+| `coordnames` |  - |
+| `coordnames<-` | -  |
+| `CRS` | `st_crs`  |
+| `dd2dms` |   |
+| `degAxis` |   |
+| `degreeLabelsEW` |   |
+| `degreeLabelsNS` |   |
+| `dimensions` | see `class(x)` with `x` an `sfg`, geometry object  |
+| `disaggregate` | see `st_cast`  |
+| `flipHorizontal` |   |
+| `flipVertical` |   |
+| `fullgrid` | * |
+| `fullgrid<-` | * |
+| `geometry` | `st_geometry`  |
+| `geometry<-` | `st_geometry<-`  |
+| `get_col_regions` | - |
+| `getGridIndex` | * |
+| `getGridTopology` | * |
+| `getLinesIDSlot` | - |
+| `getLinesLinesSlot` | - |
+| `get_ll_TOL` |   |
+| `get_ll_warn` |   |
+| `getPolygonAreaSlot` | - |
+| `getPolygonCoordsSlot` | - |
+| `getPolygonHoleSlot` | - |
+| `getPolygonLabptSlot` | - |
+| `getPolygonsIDSlot` | - |
+| `getPolygonsLabptSlot` | - |
+| `getPolygonsplotOrderSlot` | - |
+| `getPolygonsPolygonsSlot` | - |
+| `get_Polypath` | - |
+| `get_PolypathRule` | - |
+| `get_ReplCRS_warn` |   |
+| `gridat` |   |
+| `gridded` | * |
+| `gridded<-` | * |
+| `gridIndex2nb` | * |
+| `gridlines` | * |
+| `gridparameters` | * |
+| `GridTopology` | * |
+| `HexPoints2SpatialPolygons` |   |
+| `identicalCRS` | `==` method for `crs` objects  |
+| `IDvaluesGridTopology` | * |
+| `IDvaluesSpatialPixels` | * |
+| `image2Grid` | * |
+| `imageScale` | * |
+| `is.projected(x)` | `!st_is_longlat(x)`  |
+| `layout.north.arrow` |   |
+| `layout.scale.bar` |   |
+| `Line` | see `st_line` |
+| `LineLength` | see `st_length`  |
+| `Lines` | - |
+| `LinesLength` | see `st_length` |
+| `longlat.scales` |   |
+| `makegrid` | * |
+| `mapasp` |   |
+| `mapLegendGrob` |   |
+| `merge` | `merge` |
+| `over` | see `st_intersects`  |
+| `%over%` | see `st_intersects`  |
+| `panel.ggmap` | - |
+| `panel.gridplot` | - |
+| `panel.pointsplot` | - |
+| `panel.polygonsplot` | - |
+| `panel.RgoogleMaps` | - |
+| `plot` | `plot` |
+| `point.in.polygon` |   |
+| `points2grid` | * |
+| `Polygon` | see `st_polygon`, `st_multipolygon` |
+| `polygons` | - |
+| `polygons<-` | - |
+| `Polygons` | - |
+| `print.DMS` |   |
+| `proj4string` | `st_crs` |
+| `proj4string<-` | `st_crs` |
+| `rbind.SpatialLines` | `rbind`  |
+| `rbind.SpatialLinesDataFrame` | `rbind`  |
+| `rbind.SpatialMultiPoints` | `rbind`  |
+| `rbind.SpatialMultiPointsDataFrame` | `rbind`  |
+| `rbind.SpatialPixels` | `rbind`  |
+| `rbind.SpatialPixelsDataFrame` | `rbind`  |
+| `rbind.SpatialPoints` | `rbind`  |
+| `rbind.SpatialPointsDataFrame` | `rbind`  |
+| `rbind.SpatialPolygons` | `rbind`  |
+| `rbind.SpatialPolygonsDataFrame` | `rbind`  |
+| `read.asciigrid` | see `st_read`  |
+| `recenter` |   |
+| `remove.duplicates` | see `st_union` on `multipoint` |
+| `select.spatial` |   |
+| `set_ll_TOL` |   |
+| `set_ll_warn` |   |
+| `set_Polypath` |   |
+| `set_PolypathRule` |   |
+| `set_ReplCRS_warn` |   |
+| `Spatial` |   |
+| `SpatialGrid` | * |
+| `SpatialGridDataFrame` | * |
+| `SpatialLines` | see `st_sfc` |
+| `SpatialLinesDataFrame` | see `st_sf` |
+| `SpatialLinesLengths` | see `st_length` |
+| `SpatialMultiPoints` | see `st_sfc` |
+| `SpatialMultiPointsDataFrame` | see `st_sf` |
+| `SpatialPixels` | * |
+| `SpatialPixelsDataFrame` | * |
+| `SpatialPoints` | see `st_sfc` |
+| `SpatialPointsDataFrame` | see `st_sf` |
+| `SpatialPolygons` | see `st_sfc` |
+| `SpatialPolygonsDataFrame` | see `st_sf` |
+| `SpatialPolygonsRescale` | see `st_sf` |
+| `spChFIDs` | - |
+| `spChFIDs<-` | - |
+| `spDists` | `st_distance`  |
+| `spDistsN1` | see `st_distance`  |
+| `sp.grid` | - |
+| `sp.lines` | - |
+| `split` | `split`? |
+| `spmap.to.lev` | - |
+| `sppanel` | - |
+| `sp.panel.layout` | - |
+| `spplot` | `plot`, `ggplot`  |
+| `spplot.key` | -  |
+| `spplot.locator` | -  |
+| `sp.points` | -  |
+| `sp.polygons` | -  |
+| `spsample` |   |
+| `sp.text` | - |
+| `sp.theme` | - |
+| `spTransform` | `st_transform`  |
+| `summary` | `summary`  |
+| `surfaceArea` | - |
+| `write.asciigrid` | see `st_write`  |
+| `zerodist` |   |
+| `zerodist2` |   |
+
+* concerns gridded/raster data, not supported by `sf`
+
+- irrelevant
+
+## relevant commands, exported by `rgeos`
+
 | rgeos command    |  sf command |
 |------------------|-------------|
 | `gArea` | `st_area` |
@@ -66,6 +227,7 @@
 | `version_GEOS0` | |
 | `writeWKT` | `st_as_text` |
 
+## relevant (non-raster) commands, exported by `rgdal`
 
 | rgdal command    |  sf command |
 |------------------|-------------|
