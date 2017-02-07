@@ -36,7 +36,7 @@
 | `gEquals` | `st_equals` |
 | `gEqualsExact` | `st_equals_exact` |
 | `getScale` | `st_precision`, `st_set_precision` |
-| `gInterpolate` | |
+| `gInterpolate` | see `st_line_sample` |
 | `gIntersection` | `st_intersection` |
 | `gIntersects` | `st_intersects` |
 | `gIsEmpty` | |
