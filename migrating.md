@@ -17,9 +17,7 @@
 
 | rgeos command    |  sf command |
 |------------------|-------------|
-| `append.poly` | |
-| `area.poly` | |
-| `gArea` | |
+| `gArea` | `st_area` |
 | `gBinarySTRtreeQuery` | |
 | `gBoundary` | `st_boundary` |
 | `gBuffer` | `st_buffer` |
