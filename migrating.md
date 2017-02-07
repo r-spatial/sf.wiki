@@ -35,7 +35,7 @@
 | `gEnvelope` | |
 | `gEquals` | `st_equals` |
 | `gEqualsExact` | `st_equals_exact` |
-| `getScale` | `st_precision`, `st_set_precision |
+| `getScale` | `st_precision`, `st_set_precision` |
 | `gInterpolate` | |
 | `gIntersection` | `st_intersection` |
 | `gIntersects` | `st_intersects` |
