@@ -18,3 +18,8 @@
 | rgeos command    |  sf command |
 |------------------|-------------|
 | `gLength(x, byid = TRUE)` | `st_length(x)` |
+
+
+| rgdal command    |  sf command |
+|------------------|-------------|
+| `readOGR(dsn, layer)` | `st_read(dsn, layer)` |
