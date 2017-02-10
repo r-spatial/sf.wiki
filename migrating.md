@@ -253,7 +253,7 @@
 | `RGB2PCT` |  | 
 | `setCPLConfigOption` | see argument `options` of `st_read` |
 | `set_OVERRIDE_PROJ_DATUM_WITH_TOWGS84` |  |
-| `showEPSG` |  | 
+| `showEPSG` | `st_crs` | 
 | `showP4` |  |    
 | `showWKT` | `st_as_text(crs)` |
 | `writeOGR` | `st_write`, `write_sf` |
