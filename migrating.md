@@ -246,7 +246,7 @@
 | `ogrListLayers` | `st_layers` |
 | `OGRSpatialRef` | `st_crs` |
 | `project` | `st_transform` |
-| `projInfo` |  |
+| `projInfo` | `st_proj_info` |
 | `projNAD` |  |     
 | `rawTransform` |  |   
 | `readOGR` | `st_read` |
