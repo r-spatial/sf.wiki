@@ -35,16 +35,16 @@
 | `cbind.Spatial` | `cbind`  |
 | `char2dms` |   |
 | `compassRose` |   |
-| `coordinates` |   |
-| `coordinates<-` |   |
-| `coordinatevalues` |   |
+| `coordinates` | for POINT: `do.call(rbind, st_geometry(x))`  |
+| `coordinates<-` | see arg `coords` in `st_as_sf`  |
+| `coordinatevalues` | *  |
 | `coordnames` |  - |
 | `coordnames<-` | -  |
 | `CRS` | `st_crs`  |
 | `dd2dms` |   |
-| `degAxis` |   |
-| `degreeLabelsEW` |   |
-| `degreeLabelsNS` |   |
+| `degAxis` | (integrated)  |
+| `degreeLabelsEW` |  (integrated) |
+| `degreeLabelsNS` |  (integrated) |
 | `dimensions` | see `class(x)` with `x` an `sfg`, geometry object  |
 | `disaggregate` | see `st_cast`  |
 | `flipHorizontal` |   |
