@@ -172,9 +172,9 @@
 | `zerodist` |   |
 | `zerodist2` |   |
 
-* concerns gridded/raster data, not supported by `sf`
+\* concerns gridded/raster data, not supported by `sf`
 
-- irrelevant
+\- irrelevant
 
 ## relevant commands, exported by `rgeos`
 
