@@ -162,7 +162,7 @@
 | `spplot.locator` | -  |
 | `sp.points` | -  |
 | `sp.polygons` | -  |
-| `spsample` |   |
+| `spsample` | `st_sample`, `st_line_sample` (partial support)  |
 | `sp.text` | - |
 | `sp.theme` | - |
 | `spTransform` | `st_transform`  |
