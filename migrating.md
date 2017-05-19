@@ -26,7 +26,7 @@
 | `as.image.SpatialGridDataFrame` | *  |
 | `as.numeric.DMS` |   |
 | `as.SpatialLines.SLDF` | `st_geometry`  |
-| `as.SpatialPolygons.GridTopology` | see `st_makegrid`  |
+| `as.SpatialPolygons.GridTopology` | see `st_make_grid`  |
 | `as.SpatialPolygons.PolygonsList` |  - |
 | `bbexpand` |   |
 | `bbox` | `st_bbox`  |
