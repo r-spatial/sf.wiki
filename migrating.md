@@ -14,6 +14,7 @@
 | `proj4string(x) <- p4s` | `st_crs(x) <- p4s` or `st_set_crs(x, p4s)`|
 | `spTransform(x, CRSobj)` | `st_transform(x, crs)` |
 | `bbox(x)` | `st_bbox(x)` or `matrix(st_bbox(x), 2)` to get the same output as `bbox`|
+| `x@data` | `st_set_geometry(x, NULL)` |
 
 ## Full list of commands, exported by `sp`:
 
