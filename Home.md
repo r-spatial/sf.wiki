@@ -1,5 +1,5 @@
-Welcome to the sfr wiki!
+Welcome to the `sf` wiki!
 
 Topics:
 
-* [migrating from `sp` to `sf`](migrating)
+* [Migrating from `sp`, `rgeos` and `rgdal` to `sf`](Migrating)
