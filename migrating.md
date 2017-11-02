@@ -208,7 +208,7 @@
 | `gIsSimple` | `st_is_simple` |
 | `gIsValid` | `st_is_valid` |
 | `gLength` | `st_length` |
-| `gLineMerge` | `st_linemerge` |
+| `gLineMerge` | `st_line_merge` |
 | `gNearestPoints` | |
 | `gNode` | |
 | `gOverlaps` | `st_overlaps` |
