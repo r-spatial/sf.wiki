@@ -220,7 +220,7 @@
 | `gSymdifference` | `st_sym_difference` |
 | `gTouches` | `st_touches` |
 | `gUnarySTRtreeQuery` | |
-| `gUnaryUnion` | `st_union` |
+| `gUnaryUnion` | `aggregate` |
 | `gUnion` | `st_union` |
 | `gWithin` | `st_within` |
 | `gWithinDistance` | `st_within` |
