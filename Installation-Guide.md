@@ -34,6 +34,12 @@ sudo ldconfig # relink to new gdal # need to relogin R
 ```
 ### geos installation
 
+install geos-devel for lwgeom
+
+```
+sudo yum install -y geos-devel
+```
+
 go to https://trac.osgeo.org/geos to get latest geos version.
 
 ```
@@ -58,3 +64,19 @@ sudo yum install  udunits2-devel
 ```{r}
 install.packages("udunits2",configure.args='--with-udunits2-include=/usr/include/udunits2/')
 ```
+
+### lwgeom
+
+```{bash}
+sudo yum install -y liblwgeom
+```
+
+```{r}
+install.packages("lwgeom")
+```
+
+### References
+
+* http://blog.csdn.net/sam92/article/details/50779666
+* https://stackoverflow.com/questions/32806621/error-while-loading-shared-libraries-libgdal-so-1-in-archlinux
+* https://stackoverflow.com/questions/46181614/install-r-sf-package-on-centos-gdal-shared-libary-error
