@@ -4,8 +4,9 @@
 1. gdal >= 2.1 # for data structure
 2. geos >= 3.5 # for data manipulation
 3. pro4j # for projection
-4. lwgeom # for geohash
-5. udunits
+4. udunits # for units
+5. postgresql[optional]
+6. lwgeom[optional] # for geohash
 
 Centos7 default repo gives you gdal1.1, geos 2.x. However, sf::st_voronoi need geos >=3.5 and sf need gdal >= 2.1.
 
@@ -65,6 +66,20 @@ sudo yum install  udunits2-devel
 install.packages("udunits2",configure.args='--with-udunits2-include=/usr/include/udunits2/')
 ```
 
+### postgresql
+
+install postgresql-devel
+
+```
+sudo yum install postgresql-devel
+```
+
+install RPostgreSQL
+
+```
+install.packages("RPostgreSQL",dependencies=TRUE)
+```
+
 ### lwgeom
 
 ```{bash}
@@ -74,6 +89,8 @@ sudo yum install -y liblwgeom
 ```{r}
 install.packages("lwgeom")
 ```
+
+
 
 ### References
 
