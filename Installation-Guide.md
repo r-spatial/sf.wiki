@@ -7,7 +7,7 @@
 4. lwgeom # for geohash
 5. udunits
 
-Centos7 default repo gives you gdal1.1, geos 2.x. However, sf::st_vonori need geos >=3.5 and sf need gdal >= 2.1.
+Centos7 default repo gives you gdal1.1, geos 2.x. However, sf::st_voronoi need geos >=3.5 and sf need gdal >= 2.1.
 
 ### gdal installation
 
