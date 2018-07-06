@@ -209,7 +209,7 @@
 | `gIsValid` | `st_is_valid` |
 | `gLength` | `st_length` |
 | `gLineMerge` | `st_line_merge` |
-| `gNearestPoints` | |
+| `gNearestPoints` | `st_nearest_points`|
 | `gNode` | |
 | `gOverlaps` | `st_overlaps` |
 | `gPointOnSurface` | |
