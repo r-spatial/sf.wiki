@@ -203,7 +203,7 @@
 | `gInterpolate` | see `st_line_sample` |
 | `gIntersection` | `st_intersection` |
 | `gIntersects` | `st_intersects` |
-| `gIsEmpty` | |
+| `gIsEmpty` | `st_is_empty` |
 | `gIsRing` | |
 | `gIsSimple` | `st_is_simple` |
 | `gIsValid` | `st_is_valid` |
