@@ -210,7 +210,7 @@
 | `gLength` | `st_length` |
 | `gLineMerge` | `st_line_merge` |
 | `gNearestPoints` | `st_nearest_points`|
-| `gNode` | |
+| `gNode` | `st_node` |
 | `gOverlaps` | `st_overlaps` |
 | `gPointOnSurface` | |
 | `gPolygonize` | `st_polygonize` |
