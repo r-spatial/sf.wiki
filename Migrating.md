@@ -37,16 +37,16 @@
 | `char2dms` |   |
 | `compassRose` |   |
 | `coordinates` | for POINT: `do.call(rbind, st_geometry(x))`  |
-| `coordinates<-` | see arg `coords` in `st_as_sf`  |
+| `coordinates<-` | see arg `coords` in `st_as_sf`, or `st_set_geometry`  |
 | `coordinatevalues` | *  |
-| `coordnames` |  - |
+| `coordnames` |  * (in `sf`, coordinates are unnamed) |
 | `coordnames<-` | -  |
 | `CRS` | `st_crs`  |
 | `dd2dms` |   |
 | `degAxis` | (integrated)  |
 | `degreeLabelsEW` |  (integrated) |
 | `degreeLabelsNS` |  (integrated) |
-| `dimensions` | see `class(x)` with `x` an `sfg`, geometry object  |
+| `dimensions` | see `class(x)` with `x` an `sfg`, geometry object; this is not similar to `st_dimensions`!  |
 | `disaggregate` | see `st_cast`  |
 | `flipHorizontal` |   |
 | `flipVertical` |   |
@@ -108,12 +108,12 @@
 | `point.in.polygon` |   |
 | `points2grid` | * |
 | `Polygon` | see `st_polygon`, `st_multipolygon` |
-| `polygons` | - |
-| `polygons<-` | - |
+| `polygons` | `st_geometry` |
+| `polygons<-` | `st_set_geometry` |
 | `Polygons` | - |
 | `print.DMS` |   |
 | `proj4string` | `st_crs` |
-| `proj4string<-` | `st_crs` |
+| `proj4string<-` | `st_set_crs` |
 | `rbind.SpatialLines` | `rbind`  |
 | `rbind.SpatialLinesDataFrame` | `rbind`  |
 | `rbind.SpatialMultiPoints` | `rbind`  |
